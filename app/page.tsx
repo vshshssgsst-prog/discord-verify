@@ -9,8 +9,7 @@ export default function HomePage() {
   const [copied, setCopied] = useState<string | null>(null);
 
   const inviteUrl =
-    "https://discord.com/oauth2/authorize?client_id=1575841324626878494&permissions=8&scope=bot%20applications.commands
-";
+    "https://discord.com";
 
   useEffect(() => {
     const handleMove = (e: MouseEvent) => {
