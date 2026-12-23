@@ -8,8 +8,12 @@ export default function HomePage() {
   const [mouse, setMouse] = useState({ x: -500, y: -500 });
   const [copied, setCopied] = useState<string | null>(null);
 
-  const inviteUrl =
-    "https://discord.com";
+  const params = new URLSearchParams({
+    client_id: "1575841324626878494",
+    permissions: "8",
+    scope: "bot applications.commands",
+  });
+  const inviteUrl = `https://discord.com{params.toString()}`;
 
   useEffect(() => {
     const handleMove = (e: MouseEvent) => {
